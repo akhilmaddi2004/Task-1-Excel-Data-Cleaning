@@ -22,6 +22,7 @@ The **Netflix Movies and TV Shows** dataset was used to practice professional da
 7. Created a final cleaned dataset with data quality notes
 
 ## Files Included
+```
 data/
 ├── Raw_Data.xlsx
 ├── Cleaned_dataset.xlsx
